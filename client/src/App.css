@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.Win {
+  width: 700px; /* увеличил ширину */
+  height: 750px; /* увеличил высоту */
+  background: white;
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.chat {
+  height: calc(100% - 100px); /* чуть больше пространства под controls */
+  padding: 24px;
+  overflow-y: auto;
+  margin-bottom: 80px; /* больше отступа чтобы контролы не перекрывали */
+  scroll-behavior: smooth;
+}
+
+/* Стилизация скроллбара */
+.chat::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.chat::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.chat::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.controls {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}
+
+
+input, button {
+  height: 54px; /* увеличенный размер для удобства */
+  font-size: 16px;
+  border-radius: 28px;
+  border: none;
+}
+
+input {
+  width: 520px; /* увеличенная ширина поля ввода */
+  padding: 0 20px;
+  background-color: #f0f2f5;
+  transition: background-color 0.18s;
+}
+
+input:focus {
+  outline: none;
+  background-color: #e4e6eb;
+}
+
+button {
+  width: 140px; /* увеличенная кнопка */
+  background-color: #0084ff;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+button:hover {
+  background-color: #0073e6;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.name {
+  width: 150px;
+  margin-right: 10px;
+}
+
+.message {
+  margin-right: 10px;
+}
